@@ -45,3 +45,18 @@ Some place to stuff info and experiments on capturing public corporate data
     - (5) the number and type of vehicles, including the carrying capacity or gross vehicle mass of the vehicles involved in the application;
     - (6) the class or classes of goods that are conveyed or that are to be conveyed, and
     - (7) the points between or the route or routes along or the area or areas within which the road transportation is conducted or the proposed road transportation is to be conducted;
+
+## Outputs
+
+- ID numbers
+  - Names
+    - All unique occurrences can be saved to catch different forms
+    - Name changes (at least surname) are published in National? Gazettes
+- Addresses
+  - Postal
+  - Physical
+    - Sometimes as part of Road Carrier Permit route
+    - Often as part of license application or insolvency notice
+- ID number to Address relation
+  - at a certain point in time (roughly `publication date minus notice period for given publication`
+  - Often as part of license application or insolvency notice
