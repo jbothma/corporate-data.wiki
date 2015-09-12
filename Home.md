@@ -19,6 +19,10 @@ Some place to stuff info and experiments on capturing public corporate data
     - Government Notice
     - Proclamations
 - Liquor License Gazette
+  - Gauteng - Applications for liquor licenses
+  - Northern Cape - Notice of Intention to apply
+  - National - Notice of application for license
+  - National - Notice of application for removal of license
 - Legal Gazette
 - Provincial Gazette
 - Tender Bulletin
