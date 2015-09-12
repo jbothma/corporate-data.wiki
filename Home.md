@@ -24,6 +24,15 @@ Some place to stuff info and experiments on capturing public corporate data
   - National - Notice of application for license
   - National - Notice of application for removal of license
 - Legal Gazette
+  - Legal A Gazettes
+    - Deceased Estate notices
+    - Insolvency and Company Act notices
+    - Business Notices, Company Notices, Court Orders, Liquidator's notices
+  - Legal B Gazettes
+    - Public Auctions
+    - Execution Sales
+  - Legal C Gazettes
+    - Registration of a Political Party
 - Provincial Gazette
 - Tender Bulletin
 - Road Carrier Permits
