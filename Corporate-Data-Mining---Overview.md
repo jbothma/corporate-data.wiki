@@ -51,6 +51,9 @@ Anything temporary relation should have the data attached. In the long term it's
     - All unique occurrences can be saved to catch different forms
     - Name changes (at least surname) are published in National? Gazettes
   - phone numbers, email addresses, contact nature (e.g. sometimes spokesperson, sometimes technical)
+- Companies
+  - Names
+  - Addresses
 - Addresses
   - Postal
   - Physical
@@ -59,3 +62,5 @@ Anything temporary relation should have the data attached. In the long term it's
 - ID number to Address relation
   - at a certain point in time (roughly `publication date minus notice period for given publication`)
   - Often as part of license application or insolvency notice
+- Company to address relation
+- ID number to company relation
