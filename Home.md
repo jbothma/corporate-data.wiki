@@ -37,4 +37,11 @@ Some place to stuff info and experiments on capturing public corporate data
   - Same role as govt gazette at provincial level
 - Tender Bulletin
 - Road Carrier Permits
-
+  - format 
+    - (1) Application number;
+    - (2) the name of the applicant and ID number;
+    - (3) the place where the applicant conducts his business or wishes to conduct his business, as well as his postal address;
+    - (4) the nature of the application;
+    - (5) the number and type of vehicles, including the carrying capacity or gross vehicle mass of the vehicles involved in the application;
+    - (6) the class or classes of goods that are conveyed or that are to be conveyed, and
+    - (7) the points between or the route or routes along or the area or areas within which the road transportation is conducted or the proposed road transportation is to be conducted;
