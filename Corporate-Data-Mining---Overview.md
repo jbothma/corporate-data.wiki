@@ -48,6 +48,7 @@ Some place to stuff info and experiments on capturing public corporate data
   - Names
     - All unique occurrences can be saved to catch different forms
     - Name changes (at least surname) are published in National? Gazettes
+  - phone numbers, email addresses, contact nature (e.g. sometimes spokesperson, sometimes technical)
 - Addresses
   - Postal
   - Physical
