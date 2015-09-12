@@ -46,7 +46,7 @@ Some place to stuff info and experiments on capturing public corporate data
 
 Any temporary relation should have the data attached. In the long term it's important to know where a datum came from (provenance) e.g. the Gazette Number, the Notice Number in the gazette, perhaps the URL where the gazette was downloaded from.
 
-- ID numbers
+- Identities - sometimes with, sometimes without ID numbers
   - Names
     - All unique occurrences can be saved to catch different forms
     - Name changes (at least surname) are published in National? Gazettes
