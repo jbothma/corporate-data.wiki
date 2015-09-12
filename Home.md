@@ -34,6 +34,7 @@ Some place to stuff info and experiments on capturing public corporate data
   - Legal C Gazettes
     - Registration of a Political Party
 - Provincial Gazette
+  - Same role as govt gazette at provincial level
 - Tender Bulletin
 - Road Carrier Permits
 
