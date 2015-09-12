@@ -1,5 +1,8 @@
 Some place to stuff info and experiments on capturing public corporate data
 
+- [Sources](#sources)
+- [Outputs](#outputs)
+
 ## Sources
 
 - JSE
@@ -58,5 +61,5 @@ Some place to stuff info and experiments on capturing public corporate data
     - Sometimes as part of Road Carrier Permit route
     - Often as part of license application or insolvency notice
 - ID number to Address relation
-  - at a certain point in time (roughly `publication date minus notice period for given publication`
+  - at a certain point in time (roughly `publication date minus notice period for given publication`)
   - Often as part of license application or insolvency notice
