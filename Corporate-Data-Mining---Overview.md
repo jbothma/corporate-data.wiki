@@ -64,3 +64,4 @@ Anything temporary relation should have the data attached. In the long term it's
   - Often as part of license application or insolvency notice
 - Company to address relation
 - ID number to company relation
+- Lawyers acting for companies? e.g. in court orders or liquidation notices
